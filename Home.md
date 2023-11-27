@@ -1,0 +1,35 @@
+# 1. Introdução
+
+## 1.1 Finalidade
+
+Este documento possui como finalidade a solução da falta de gerenciamento relacionada às chaves do Instituto Federal do Piauí, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal a diretoria do instituto IFPI.
+
+## 1.2 Escopo 
+
+Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
+
+## 1.3 Diagrama de caso
+
+![kkk drawio](https://github.com/4ngical/chaves/assets/144693461/30ed6956-07ba-413b-a159-3bf77f091de3)
+# [2.1 Atores de Casos de Uso](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Arquitetura#21-atores-de-casos-de-uso)
+
+
+| Ator  | Descrição |
+| ------------- | ------------- |
+| Segurança  | O segurança irá ter controle da entrada e saída das chaves. |
+| Aluno  | O aluno irá ter facilidade para ter acesso as chaves.  |
+| Monitor | O monitor irá ter a segurança em que a chaves não serão perdidas.   |
+| Zelador | O zelador irá poder limpar o ambiente sem atrasos.  |
+
+## 2.2 Descrições de caso de Uso
+| Caso de Uso  | Descrição |
+| ------------- | ------------- |
+| UC01 - Controlhe das chaves | Acessar quem pegou.  |
+| UC02 - Limpeza dos laboratórios | Não ter atraso para limpar   |
+| UC03 - Devolução | Entrega das chaves com segurança|
+| UC03 - Transferir posse | Registrar novo portador das chaves |
+
+## 3. Visão lógica
+## 3.1 Diagrama de classe
+![image](https://github.com/4ngical/chaves/assets/145994180/4f308ce9-5617-4a07-a56c-adf013613378)
+
