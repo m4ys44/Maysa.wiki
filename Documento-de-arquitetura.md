@@ -31,5 +31,4 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 ## 3. Visão lógica
 ## 3.1 Diagrama de classe
-![image](https://github.com/4ngical/chaves/assets/145994180/4f308ce9-5617-4a07-a56c-adf013613378)
-
+![maysa](https://github.com/m4ys44/Maysa/assets/145994180/286b74df-43c6-412c-9033-d2726841a480)
