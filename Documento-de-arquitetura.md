@@ -42,7 +42,13 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 ![maysa](https://github.com/m4ys44/Maysa/assets/145994180/7d0e2cb9-7144-4fc0-b27f-562ade349f35)
 
 # 3.2.2 Lógica das Responsabilidades
-Classe: Posse
-Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
+**Classe:** Posse
 
 
+**Responsabilidade**: cadastrar() - Cadastrar a posse de uma chave para um usuário.
+
+* Criar um objeto usuário com os dados repassados
+* Criar um objeto chave com os dados repassados
+* Verificar se o usuário existe
+* Verificar se a chave existe
+* Verificar se a chave está disponível
