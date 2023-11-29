@@ -2,11 +2,13 @@
 
 ## 1.1 Finalidade
 
-Este documento possui como finalidade a solução da falta de gerenciamento relacionada às chaves do Instituto Federal do Piauí, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal a diretoria do instituto IFPI.
+Este documento possui como finalidade a solução da falta de gerenciamento relacionada às chaves do Instituto Federal do Piauí, desenvolvido nas disciplinas d3.2 Colaboração entre Classes
+O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.e Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal a diretoria do instituto IFPI.
 
 ## 1.2 Escopo 
 
-Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
+Este artefato documenta assunto
+s relacionados a visões de casos de uso e de lógica do projeto.
 
 ## 1.3 Diagrama de caso
 
@@ -32,3 +34,15 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 3. Visão lógica
 ## 3.1 Diagrama de classe
 ![image](https://github.com/1s4c-3m4no3l/isacemanoel/assets/132275877/c3beb59d-e7ea-463f-a36b-c2a1af4e3fe1)
+
+# 3.2 Colaboração entre Classes
+O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+
+#  3.2.1 Cartão CRC
+![maysa](https://github.com/m4ys44/Maysa/assets/145994180/7d0e2cb9-7144-4fc0-b27f-562ade349f35)
+
+# 3.2.2 Lógica das Responsabilidades
+Classe: Posse
+Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
+
+
