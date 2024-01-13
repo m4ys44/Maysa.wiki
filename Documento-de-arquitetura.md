@@ -2,13 +2,11 @@
 
 ## 1.1 Finalidade
 
-Este documento possui como finalidade a solução da falta de gerenciamento relacionada às chaves do Instituto Federal do Piauí, desenvolvido nas disciplinas d3.2 Colaboração entre Classes
-O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.e Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal a diretoria do instituto IFPI.
+Este documento possui como finalidade a solução da falta de gerenciamento relacionada às chaves do Instituto Federal do Piauí, desenvolvido na disciplina.
 
 ## 1.2 Escopo 
 
-Este artefato documenta assunto
-s relacionados a visões de casos de uso e de lógica do projeto.
+Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 
 ## 1.3 Diagrama de caso
 
