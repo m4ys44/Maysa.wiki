@@ -1,16 +1,18 @@
-# 1. Introdução
+# [1. Introdução](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
 
-## 1.1 Finalidade
+
+# [1.1 Finalidade](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Arquitetura#11-finalidade)
+ 
 
 Este documento possui como finalidade a solução da falta de gerenciamento relacionada às chaves do Instituto Federal do Piauí, desenvolvido na disciplina.
 
-## 1.2 Escopo 
+
+# [1.2 Escopo](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Arquitetura#12-escopo)
 
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
+# [2. Visão dos Casos de Uso](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Arquitetura#2-vis%C3%A3o-dos-casos-de-uso)
+![image](https://github.com/1s4c-3m4no3l/isacemanoel/assets/132275877/039c27d8-fffb-4b94-965e-b928394027d5)
 
-## 1.3 Diagrama de caso
-
-![kkk drawio](https://github.com/4ngical/chaves/assets/144693461/30ed6956-07ba-413b-a159-3bf77f091de3)
 # [2.1 Atores de Casos de Uso](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Arquitetura#21-atores-de-casos-de-uso)
 
 
